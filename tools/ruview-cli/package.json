@@ -1,7 +1,7 @@
 {
   "name": "@ruv/ruview-cli",
   "version": "0.0.1",
-  "description": "RuView CLI — shell access to WiFi-DensePose sensing, inference, and training capabilities",
+  "description": "RuView CLI \u2014 shell access to WiFi-DensePose sensing, inference, and training capabilities",
   "private": true,
   "type": "module",
   "main": "dist/index.js",
@@ -13,8 +13,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch",
+    "build": "node init && tsc",
+    "dev": "node init && tsc --watch",
     "test": "node --experimental-vm-modules node_modules/.bin/jest",
     "lint": "eslint src --ext .ts",
     "typecheck": "tsc --noEmit"
